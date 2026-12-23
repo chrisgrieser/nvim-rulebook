@@ -108,7 +108,7 @@ function actions.ignoreRule(diag)
 			.. "%s*$"
 		local sep = sourceConf.multiRuleSeparator or ", "
 
-		if location == "location" or location == "inlineBeforeDiagnostic" then
+		if location == "sameLine" or location == "inlineBeforeDiagnostic" then
 			local oldCode = curLine:match(existingRulePattern)
 			if oldCode then
 				code = oldCode .. sep .. code
